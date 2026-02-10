@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartBuild</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="navbar">
+<div class="logo">SmartBuild</div>
+<nav>
+<ul id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#tools">Tools</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+
+<section class="hero" id="home">
+<h1>Modern Construction Equipment</h1>
+<p>Smart • Strong • Professional Tools</p>
+<button onclick="goTools()">Explore Tools</button>
+</section>
+
+
+<section class="tools" id="tools">
+<h2>Construction Tools</h2>
+<input type="text" id="search" placeholder="Search tool..." onkeyup="searchTool()">
+
+
+<div class="grid" id="toolGrid">
+<div class="card" data-name="drill">
+<img src="https://images.unsplash.com/featured/?electric-drill">
+<h3>Electric Drill</h3>
+<p>High Power Tool</p>
+</div>
+
+
+<div class="card" data-name="welding">
+<img src="https://images.unsplash.com/featured/?welding-machine">
+<h3>Welding Machine</h3>
+<p>Industrial Welding</p>
+</div>
+
+
+<div class="card" data-name="cement">
+<img src="https://images.unsplash.com/featured/?cement-mixer">
+<h3>Cement Mixer</h3>
+<p>Concrete Machine</p>
+</div>
+
+
+<div class="card" data-name="generator">
+<img src="https://images.unsplash.com/featured/?generator">
+<h3>Generator</h3>
+<p>Power Supply</p>
+</div>
+</div>
+</section>
+
+
+<section class="about" id="about">
+</html>

@@ -1,0 +1,45 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#f4f4f4;}
+
+
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:15px 30px;background:#111;color:white;position:sticky;top:0;}
+.logo{font-size:24px;font-weight:bold;color:#ffb703;}
+.navbar ul{display:flex;gap:20px;list-style:none;}
+.navbar a{color:white;text-decoration:none;}
+.menu{display:none;font-size:26px;cursor:pointer;}
+
+
+.hero{height:90vh;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/featured/?construction-site') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:center;color:white;text-align:center;}
+.hero h1{font-size:3rem;}
+.hero button{margin-top:15px;padding:12px 30px;border:none;background:#ffb703;border-radius:25px;cursor:pointer;font-weight:bold;}
+
+
+.tools{padding:60px 30px;text-align:center;}
+.tools input{padding:10px;width:260px;border-radius:20px;border:1px solid #ccc;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;margin-top:40px;}
+.card{background:white;border-radius:15px;overflow:hidden;transition:.3s;}
+.card:hover{transform:translateY(-10px);box-shadow:0 10px 20px rgba(0,0,0,.2);}
+.card img{width:100%;height:200px;object-fit:cover;}
+.card h3{margin:10px;}
+
+
+.about{background:#111;color:white;padding:60px 30px;text-align:center;}
+
+
+.contact{padding:60px 30px;text-align:center;}
+.contact form{max-width:400px;margin:auto;display:flex;flex-direction:column;gap:15px;}
+.contact input,.contact textarea{padding:12px;border:1px solid #ccc;border-radius:5px;}
+.contact button{background:#ffb703;border:none;padding:12px;font-weight:bold;cursor:pointer;}
+
+
+footer{background:#000;color:white;text-align:center;padding:15px;}
+
+
+/* Responsive */
+@media(max-width:1024px){.grid{grid-template-columns:repeat(2,1fr);} }
+@media(max-width:768px){
+.navbar ul{display:none;flex-direction:column;position:absolute;top:60px;right:0;background:#111;width:100%;}
+.navbar ul.show{display:flex;}
+.menu{display:block;}
+}
+@media(max-width:600px){.grid{grid-template-columns:1fr;} .hero h1{font-size:1.8rem;}}
